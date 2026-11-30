@@ -96,3 +96,37 @@
     min-height: 0;
   }
 }
+.founder-stat {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.035);
+  padding: 30px 20px;
+}
+
+.founder-stat strong {
+  font-size: 82px;
+  line-height: 1;
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: -4px;
+}
+
+.founder-stat span {
+  margin-top: 16px;
+  color: #9fc5e5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.founder-stat small {
+  margin-top: 14px;
+  color: #c1d3e2;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
