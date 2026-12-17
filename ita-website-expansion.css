@@ -268,21 +268,24 @@
   background: #12273c;
 }
 
+
 .founder-visual img {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 790 / 560;
-  object-fit: cover;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 
-.founder-visual figcaption {
-  padding: 16px;
-  color: #b5c8d8;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  line-height: 1.7;
+
+.founder-visual {
+  margin: 0;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  border: 1px solid #a9c6df55;
+  background: #ffffff;
 }
 
 .founder-metrics {
