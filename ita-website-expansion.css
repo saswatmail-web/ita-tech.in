@@ -286,7 +286,16 @@
   height: auto;
   overflow: visible;
   border: 1px solid #a9c6df55;
-  background: #ffffff;
+  background: #12273c;
+}
+.founder-visual figcaption {
+  padding: 16px;
+  color: #b5c8d8;
+  background: #12273c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  line-height: 1.7;
 }
 
 .founder-metrics {
