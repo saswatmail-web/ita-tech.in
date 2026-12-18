@@ -1,4 +1,4 @@
-/* ITA expansion: image-led hero, five advisory pillars and industry environments */
+/* ITA expansion: image-led hero, integrated technology capabilities and industry environments */
 .hero-photo-panel {
   justify-self: end;
   position: relative;
@@ -375,3 +375,39 @@
   }
 }
 
+
+
+/* Capability and delivery refinements aligned with the ITA Capability Statement */
+.capability-grid .service-card-lead { grid-column: span 6; min-height: 210px; border-color: #9fc5e355; background: #203f5b; }
+.capability-grid .service-card-lead h3 { font-size: 23px; }
+.capability-grid .service-card-wide { grid-column: span 6; }
+.approach-note { max-width: 900px; margin: 34px 0 0; padding: 20px 24px; border-left: 3px solid #1769AA; background: #eaf0f4; color: #52677a; font-size: 12px; line-height: 1.85; }
+.industry-card:nth-child(4), .industry-card:nth-child(5) { grid-column: span 2; }
+.industry-card:nth-child(7) { grid-column: span 2; }
+@media(max-width:900px) { .capability-grid .service-card-lead, .capability-grid .service-card-wide { grid-column: span 6; } .industry-card:nth-child(4), .industry-card:nth-child(5), .industry-card:nth-child(7) { grid-column: auto; } }
+@media(max-width:680px) { .capability-grid .service-card-lead, .capability-grid .service-card-wide { grid-column: auto; } }
+
+
+/* Final capability-card and seven-industry layout refinement */
+.capability-grid { align-items: stretch; }
+.capability-grid .service-card-lead { grid-column: 1 / -1; min-height: 0; padding: 30px 34px; display: grid; grid-template-columns: 70px minmax(180px, .8fr) 1.2fr; column-gap: 24px; align-items: start; }
+.capability-grid .service-card-lead .service-number { grid-row: 1 / span 2; font-size: 38px; }
+.capability-grid .service-card-lead .service-type { margin: 4px 0 10px; }
+.capability-grid .service-card-lead h3 { grid-column: 2; margin: 0; font-size: 23px; }
+.capability-grid .service-card-lead > p:last-child { grid-column: 3; grid-row: 1 / span 2; }
+.capability-grid > .service-card:not(.service-card-lead) { grid-column: span 2; min-height: 260px; }
+.capability-grid .service-card-delivery { grid-column: span 2; min-height: 260px; }
+.industry-card:nth-child(7) { grid-column: 3 / span 2; }
+.industry-card > img { object-position: center; }
+@media(max-width:900px) {
+  .capability-grid .service-card-lead { grid-template-columns: 54px 1fr; }
+  .capability-grid .service-card-lead > p:last-child { grid-column: 2; grid-row: auto; margin-top: 12px; }
+  .capability-grid > .service-card:not(.service-card-lead), .capability-grid .service-card-delivery { grid-column: span 3; }
+  .industry-card:nth-child(7) { grid-column: auto; }
+}
+@media(max-width:680px) {
+  .capability-grid .service-card-lead { display: block; padding: 24px; }
+  .capability-grid .service-card-lead .service-number { font-size: 30px; }
+  .capability-grid .service-card-lead h3 { margin-bottom: 12px; }
+  .capability-grid > .service-card:not(.service-card-lead), .capability-grid .service-card-delivery { grid-column: auto; }
+}
