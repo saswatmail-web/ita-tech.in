@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Integrated command and control centre</title><desc id="desc">A modern operations room with a wide video wall, live site views, network topology and analytics dashboards.</desc>
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#173b59"/><stop offset="1" stop-color="#071827"/></linearGradient>
+ <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#1a5a7c"/><stop offset="1" stop-color="#081c31"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#d5e2e9"/><stop offset="1" stop-color="#536b7b"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/><path d="M0 0H1200V70H0Z" fill="#0b2033"/><path d="M0 70H1200" stroke="#8cc9ee" stroke-opacity=".35" stroke-width="2"/>
+<rect x="70" y="95" width="1060" height="330" rx="10" fill="#050e18" stroke="#54758c" stroke-width="12"/>
+<rect x="92" y="117" width="1016" height="286" fill="#0c2238"/>
+<g stroke="#6db9e5" stroke-width="3" fill="url(#screen)">
+ <rect x="110" y="135" width="260" height="116"/><rect x="382" y="135" width="260" height="116"/><rect x="654" y="135" width="190" height="116"/><rect x="856" y="135" width="234" height="116"/>
+ <rect x="110" y="264" width="260" height="116"/><rect x="382" y="264" width="260" height="116"/><rect x="654" y="264" width="190" height="116"/><rect x="856" y="264" width="234" height="116"/>
+</g>
+<g fill="#7cc9ee" opacity=".85"><path d="M120 230l38-42 30 24 40-52 55 42 35-20v60H120Z"/><path d="M392 230l44-34 32 18 44-48 50 34 62-22v52H392Z"/><path d="M120 360l45-40 38 18 48-42 55 34 54-18v68H120Z"/><path d="M392 360l48-36 42 24 52-55 52 32 46-12v47H392Z"/></g>
+<g fill="none" stroke="#42d7f5" stroke-width="3"><path d="M675 224l45-54 52 32 48-46M690 190l35 35 45-18 25-45M875 170l60 40 55-30 65 48M875 305l55-20 42 40 60-42"/></g>
+<g fill="#48e1ff"><circle cx="720" cy="170" r="7"/><circle cx="772" cy="202" r="7"/><circle cx="820" cy="156" r="7"/><circle cx="935" cy="210" r="7"/><circle cx="990" cy="180" r="7"/><circle cx="1032" cy="228" r="7"/></g>
+<g fill="#b9e9ff" font-family="Arial,sans-serif" font-size="15" font-weight="700"><text x="110" y="126">LIVE SITE MONITORING</text><text x="654" y="126">NETWORK TOPOLOGY</text><text x="856" y="126">PERFORMANCE</text></g>
+<g fill="#3bd2f2"><rect x="875" y="325" width="16" height="40"/><rect x="900" y="304" width="16" height="61"/><rect x="925" y="338" width="16" height="27"/><rect x="950" y="292" width="16" height="73"/><rect x="975" y="315" width="16" height="50"/><rect x="1000" y="280" width="16" height="85"/></g>
+<rect x="0" y="450" width="1200" height="225" fill="#091522"/><path d="M0 470H1200" stroke="#5f8da9" stroke-width="3" opacity=".5"/>
+<g fill="#132b40" stroke="#42657e" stroke-width="3"><path d="M85 510h245l25 95H60Z"/><path d="M475 510h245l25 95H450Z"/><path d="M865 510h245l25 95H840Z"/></g>
+<g fill="#8dd8f6" stroke="#d5f4ff" stroke-width="3"><rect x="105" y="460" width="200" height="116" rx="5"/><rect x="495" y="460" width="200" height="116" rx="5"/><rect x="885" y="460" width="200" height="116" rx="5"/></g>
+<g fill="#0d2940"><rect x="116" y="471" width="178" height="92"/><rect x="506" y="471" width="178" height="92"/><rect x="896" y="471" width="178" height="92"/></g>
+<g fill="none" stroke="#36bde9" stroke-width="3"><path d="M130 545l35-45 30 25 25-33 55 48M520 545l35-45 30 25 25-33 55 48M910 545l35-45 30 25 25-33 55 48"/></g>
+<g fill="#d7e8f2"><circle cx="215" cy="610" r="22"/><circle cx="605" cy="610" r="22"/><circle cx="995" cy="610" r="22"/></g>
+<g fill="#9fc5e3" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3"><text x="600" y="655" text-anchor="middle">INTEGRATED COMMAND &amp; CONTROL CENTRE</text></g>
+</svg>
