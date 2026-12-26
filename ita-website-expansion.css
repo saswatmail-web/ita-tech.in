@@ -684,3 +684,20 @@
   .ai-video-layers li span { display: block; margin-top: 4px; text-align: left; }
   .ai-video-positioning { padding: 20px; }
 }
+
+
+/* Contrast correction: keep the AI capability card consistent with the dark service-card system */
+.capability-grid .service-card-ai {
+  background: #1b354e;
+  border-color: #ffffff20;
+}
+.capability-grid .service-card-ai h3 {
+  color: #ffffff;
+}
+.capability-grid .service-card-ai > p {
+  color: #c0ccd6;
+}
+.capability-grid .service-card-ai .text-link {
+  color: #9fc5e3;
+  border-color: #9fc5e366;
+}
