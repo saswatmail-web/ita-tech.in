@@ -500,3 +500,187 @@
         grid-template-columns: 1fr;
     }
 }
+
+
+/* AI Video Analytics & Edge Intelligence — dedicated service section */
+.capability-grid .service-card-ai {
+  border-color: #9fc5e355;
+  background: #f0f5f9;
+}
+.capability-grid .service-card-ai h3 { color: var(--navy); }
+.capability-grid .service-card-ai .text-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+}
+.capability-grid .service-card-delivery { grid-column: 2 / span 4; }
+.ai-video-section {
+  padding: 96px 0 104px;
+  background: #f5f8fb;
+}
+.ai-video-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 52px;
+  margin-bottom: 34px;
+}
+.ai-video-heading h2 {
+  margin: 0;
+  color: var(--navy);
+  font: 700 clamp(34px, 4vw, 48px)/1.2 var(--display);
+  letter-spacing: -2px;
+}
+.ai-video-heading h2 em { color: var(--blue); }
+.ai-video-heading > p {
+  max-width: 430px;
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.ai-video-intro {
+  max-width: 930px;
+  margin-bottom: 30px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+.ai-video-capability-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.ai-video-card {
+  min-height: 205px;
+  padding: 25px;
+  border: 1px solid #dfe6eb;
+  background: #fff;
+}
+.ai-video-card > span {
+  color: var(--blue);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+.ai-video-card h3 {
+  margin: 13px 0 9px;
+  color: var(--navy);
+  font: 700 18px/1.35 var(--display);
+}
+.ai-video-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.ai-video-architecture {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 42px;
+  align-items: start;
+  margin-top: 42px;
+  padding: 32px;
+  background: #14283d;
+  color: #fff;
+}
+.ai-video-architecture h3,
+.ai-video-usecases h3 {
+  margin: 0 0 12px;
+  font: 700 23px/1.35 var(--display);
+}
+.ai-video-architecture > div > p:last-child {
+  color: #c2ced8;
+  font-size: 12px;
+  line-height: 1.8;
+}
+.ai-video-layers {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: ai-layer;
+}
+.ai-video-layers li {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 12px 15px;
+  border: 1px solid #ffffff28;
+  background: #ffffff0b;
+  counter-increment: ai-layer;
+}
+.ai-video-layers li strong { font-size: 12px; }
+.ai-video-layers li span {
+  color: #b9cbd9;
+  font-size: 11px;
+  text-align: right;
+}
+.ai-video-usecases { margin-top: 42px; }
+.ai-video-usecases h3 { color: var(--navy); }
+.ai-video-usecases ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 20px;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ai-video-usecases li {
+  position: relative;
+  padding: 11px 12px 11px 25px;
+  border-bottom: 1px solid #dfe6eb;
+  color: var(--muted);
+  font-size: 12px;
+}
+.ai-video-usecases li::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 17px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+.ai-video-positioning {
+  margin-top: 34px;
+  padding: 24px 26px;
+  border-left: 3px solid #1769aa;
+  background: #e7eef4;
+}
+.ai-video-positioning > strong {
+  color: var(--navy);
+  font: 700 17px/1.4 var(--display);
+}
+.ai-video-positioning p {
+  max-width: 950px;
+  margin: 9px 0 12px;
+  color: #52677a;
+  font-size: 12px;
+  line-height: 1.85;
+}
+.ai-video-positioning .text-link {
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+}
+@media (max-width: 900px) {
+  .capability-grid .service-card-delivery { grid-column: 1 / -1; }
+  .ai-video-heading { display: block; }
+  .ai-video-heading > p { margin-top: 18px; max-width: 650px; }
+  .ai-video-capability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ai-video-architecture { grid-template-columns: 1fr; gap: 20px; }
+  .ai-video-usecases ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 680px) {
+  .ai-video-section { padding: 70px 0; }
+  .ai-video-capability-grid, .ai-video-usecases ul { grid-template-columns: 1fr; }
+  .ai-video-architecture { padding: 23px; }
+  .ai-video-layers li { display: block; }
+  .ai-video-layers li span { display: block; margin-top: 4px; text-align: left; }
+  .ai-video-positioning { padding: 20px; }
+}
