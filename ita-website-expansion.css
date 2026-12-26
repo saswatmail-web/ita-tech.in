@@ -14,7 +14,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #07152208 15%, #07152230 48%, #071522e8 100%);
+  background: linear-gradient(180deg, #07152200 15%, #07152218 48%, #071522c8 100%);
 }
 .hero-photo-panel > img {
   display: block;
@@ -22,7 +22,7 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
-  filter: saturate(.82);
+  filter: brightness(1.12) saturate(.9);
 }
 .hero-photo-panel figcaption {
   position: absolute;
@@ -992,3 +992,14 @@
 .command-visual figcaption{position:absolute;left:0;right:0;bottom:0;padding:24px 18px 14px;text-align:center;color:#d9f2ff;font-size:9px;font-weight:800;letter-spacing:2px;background:linear-gradient(transparent,#071827d9)}
 @media(max-width:1000px){.command-visual{aspect-ratio:16/9}}
 @media(max-width:680px){.command-visual{aspect-ratio:16/9}.command-visual img{width:210%}.command-visual figcaption{font-size:8px;letter-spacing:1.2px}}
+
+
+/* Preserve the original hero image treatment on mobile, where it already looks right. */
+@media (max-width: 680px) {
+  .hero-photo-panel::after {
+    background: linear-gradient(180deg, #07152208 15%, #07152230 48%, #071522e8 100%);
+  }
+  .hero-photo-panel > img {
+    filter: saturate(.82);
+  }
+}
