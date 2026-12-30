@@ -1094,3 +1094,23 @@
 .homepage-ecosystem-foot .button-dark{background:var(--navy);color:#fff}
 @media(max-width:1000px){.homepage-ecosystem-heading{gap:30px}.homepage-ecosystem-grid{grid-template-columns:repeat(2,1fr)}.homepage-ecosystem-grid article:last-child{grid-column:1/-1}}
 @media(max-width:680px){.homepage-ecosystem-section{padding:62px 0 68px}.homepage-ecosystem-heading{grid-template-columns:1fr;gap:16px;margin-bottom:24px}.homepage-ecosystem-feature{grid-template-columns:1fr}.homepage-ecosystem-image img{height:auto;min-height:0;aspect-ratio:16/9}.homepage-ecosystem-copy{padding:25px 22px}.homepage-ecosystem-grid{grid-template-columns:1fr}.homepage-ecosystem-grid article,.homepage-ecosystem-grid article:last-child{grid-column:auto;min-height:0;padding:18px}.homepage-ecosystem-foot{align-items:flex-start;flex-direction:column;padding:17px}}
+
+
+/* Compact technology familiarity section */
+.ecosystem-brands { padding: 48px 0 52px; }
+.ecosystem-section-heading { gap: 28px; margin-bottom: 22px; }
+.ecosystem-section-heading > p { line-height: 1.6; }
+.ecosystem-category { gap: 26px; padding: 21px 24px; margin-bottom: 10px; }
+.ecosystem-index { font-size: 21px; }
+.ecosystem-kicker { margin: 9px 0 6px; }
+.ecosystem-category h3 { margin-bottom: 6px; font-size: 18px; line-height: 1.3; }
+.ecosystem-category-copy > p:not(.ecosystem-kicker) { margin-bottom: 0; line-height: 1.6; }
+.ecosystem-neutral-panel { padding: 16px 18px; }
+.ecosystem-neutral-panel span { margin-bottom: 7px; }
+.ecosystem-neutral-panel strong { font-size: 16px; }
+.ecosystem-neutral-panel p { margin-top: 5px; line-height: 1.55; }
+@media (max-width: 680px) {
+  .ecosystem-brands { padding: 38px 0 42px; }
+  .ecosystem-category { padding: 18px; gap: 14px; }
+  .ecosystem-neutral-panel { padding: 14px 16px; }
+}
