@@ -1047,3 +1047,22 @@
 .meeting-room-visual{padding:0;min-height:350px;background:#dce5eb}
 .meeting-room-visual img{display:block;width:100%;height:100%;min-height:350px;object-fit:cover;object-position:center}
 @media(max-width:680px){.meeting-room-visual{min-height:0}.meeting-room-visual img{height:auto;min-height:0;aspect-ratio:16/9;object-fit:cover}}
+
+
+/* Homepage integrated command centre feature */
+.command-centre-section{padding:96px 0 100px;background:#fff}
+.command-centre-heading{display:grid;grid-template-columns:1fr .8fr;gap:58px;align-items:end;margin-bottom:38px}
+.command-centre-heading h2{margin:0;color:var(--navy);font:700 clamp(34px,4vw,48px)/1.2 var(--display);letter-spacing:-2px}
+.command-centre-heading h2 em{color:var(--blue)}
+.command-centre-heading>p{max-width:480px;margin:0 0 4px;color:var(--muted);font-size:13px;line-height:1.9}
+.command-centre-feature{display:grid;grid-template-columns:.88fr 1.12fr;min-height:390px;background:var(--navy);color:#fff}
+.command-centre-copy{align-self:center;padding:40px}
+.command-centre-kicker{color:#9fc5e3;font-size:9px;font-weight:800;letter-spacing:1.4px}
+.command-centre-copy h3{margin:17px 0 13px;color:#fff;font:700 25px/1.35 var(--display)}
+.command-centre-copy p{margin:0 0 13px;color:#c5d1dc;font-size:12px;line-height:1.9}
+.command-centre-copy .text-link{display:inline-block;margin-top:8px;color:#fff;border-color:#9fc5e3}
+.command-centre-image{position:relative;min-width:0;min-height:390px;margin:0;overflow:hidden;background:#071827}
+.command-centre-image img{display:block;width:100%;height:100%;min-height:390px;object-fit:cover;object-position:center}
+.command-centre-image figcaption{position:absolute;right:0;bottom:0;left:0;padding:30px 18px 15px;text-align:center;color:#e3f2fc;background:linear-gradient(transparent,#071827dc);font-size:9px;font-weight:800;letter-spacing:1.6px}
+@media(max-width:900px){.command-centre-heading{grid-template-columns:1fr;gap:20px}.command-centre-feature{grid-template-columns:1fr}.command-centre-image{min-height:0;aspect-ratio:16/9}.command-centre-image img{min-height:0}}
+@media(max-width:680px){.command-centre-section{padding:70px 0}.command-centre-copy{padding:28px 24px}.command-centre-image figcaption{font-size:8px;letter-spacing:1px}}
